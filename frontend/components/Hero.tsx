@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState, useEffect, useRef } from "react";
+import React, { useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 import Image from "next/image";
 import { ChevronDown } from "lucide-react";
@@ -10,19 +10,6 @@ const characters = headline.split(""); // Letter by letter reveal
 
 export default function Hero() {
   const containerRef = useRef<HTMLElement>(null);
-  const [isTouch, setIsTouch] = useState(true);
-
-  useEffect(() => {
-    const checkTouch = () => {
-      const isTouchDevice = window.matchMedia("(hover: none) and (pointer: coarse)").matches;
-      const isMobileWidth = window.innerWidth < 768;
-      setIsTouch(isTouchDevice || isMobileWidth);
-    };
-    
-    checkTouch();
-    window.addEventListener("resize", checkTouch);
-    return () => window.removeEventListener("resize", checkTouch);
-  }, []);
 
   // Scroll logic for the crossfade into the parallax moment
   const { scrollYProgress } = useScroll({
@@ -159,7 +146,7 @@ export default function Hero() {
           {/* Foreground Text Layer (Moves fast up) */}
           <motion.div style={{ y: fgY }} className="absolute inset-0 z-20 flex flex-col items-center justify-center text-center px-6">
             <h2 className="text-h3 md:text-h2 font-serif text-white max-w-4xl tracking-tight drop-shadow-2xl">
-              A deeply personal narrative, <br/>set against the world's most breathtaking canvases.
+              A deeply personal narrative, <br/>set against the world&apos;s most breathtaking canvases.
             </h2>
             <div className="mt-12 pointer-events-auto">
               <button

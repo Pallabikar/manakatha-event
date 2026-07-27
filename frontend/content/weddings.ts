@@ -4,6 +4,7 @@ export interface WeddingCaseStudy {
   guestCount: number;
   budgetBracket: string;
   image: string;
+  video?: string;
   slug: string;
 }
 

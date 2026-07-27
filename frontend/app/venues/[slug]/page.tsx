@@ -131,11 +131,11 @@ export default function VenueDetail({ params }: { params: { slug: string } }) {
             <div>
               <h2 className="text-h3 font-serif mb-6">The Manakatha Experience</h2>
               <p className="text-body text-muted/80 leading-relaxed mb-8">
-                When you book {venue.name} through us, you aren't just securing a venue. You are securing a team of dedicated planning specialists committed to bringing your exact vision to life.
+                When you book {venue.name} through us, you aren&apos;t just securing a venue. You are securing a team of dedicated planning specialists committed to bringing your exact vision to life.
               </p>
             </div>
             <div>
-              <h3 className="text-h5 font-serif mb-6">What's typically included:</h3>
+              <h3 className="text-h5 font-serif mb-6">What&apos;s typically included:</h3>
               <ul className="flex flex-col gap-4">
                 {includedItems.map((item, i) => (
                   <li key={i} className="flex items-start gap-3">

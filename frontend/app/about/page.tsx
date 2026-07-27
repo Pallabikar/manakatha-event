@@ -48,7 +48,7 @@ export default function AboutPage() {
                 subtitle="Who We Are"
               />
               <p className="text-body md:text-h5 font-serif text-muted/90 leading-relaxed text-balance mb-8">
-                Manakatha Events is a full-service event management company specializing in luxury weddings, destination experiences, and grand celebrations across India and beyond. We believe every celebration deserves to be extraordinary, and we're dedicated to making that vision a reality.
+                Manakatha Events is a full-service event management company specializing in luxury weddings, destination experiences, and grand celebrations across India and beyond. We believe every celebration deserves to be extraordinary, and we&apos;re dedicated to making that vision a reality.
               </p>
               
               <div className="relative w-full h-[400px] rounded-card overflow-hidden mb-12">
@@ -67,12 +67,12 @@ export default function AboutPage() {
 
               <h3 className="font-serif text-h3 mb-4">Experience That Matters</h3>
               <p className="text-body text-muted/80 leading-relaxed mb-8">
-                With years of expertise curating seamless events for discerning clients across premium destinations, we've mastered the art of turning dreams into reality. From intimate gatherings to grand celebrations, our team brings precision, creativity, and passion to every project.
+                With years of expertise curating seamless events for discerning clients across premium destinations, we&apos;ve mastered the art of turning dreams into reality. From intimate gatherings to grand celebrations, our team brings precision, creativity, and passion to every project.
               </p>
 
               <h3 className="font-serif text-h3 mb-4">What Sets Us Apart</h3>
               <p className="text-body text-muted/80 leading-relaxed mb-8">
-                Creative storytelling through innovative design, breathtaking decor, and flawless execution. We don't just plan events — we craft experiences that resonate with emotion and elegance.
+                Creative storytelling through innovative design, breathtaking decor, and flawless execution. We don&apos;t just plan events — we craft experiences that resonate with emotion and elegance.
               </p>
 
               <h3 className="font-serif text-h3 mb-4">Portfolio Highlights</h3>

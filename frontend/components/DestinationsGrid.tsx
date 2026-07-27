@@ -6,7 +6,7 @@ import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 import { useSearchParams, useRouter } from "next/navigation";
 import { ArrowRight, MapPin } from "lucide-react";
-import { destinations, Destination } from "@/content/destinations";
+import { destinations } from "@/content/destinations";
 
 const categories = ["All", "Heritage", "Beach", "Resort", "Hill", "International"];
 
@@ -79,7 +79,7 @@ export default function DestinationsGrid() {
       {filteredDestinations.length > 0 ? (
         <motion.div layout className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           <AnimatePresence>
-            {filteredDestinations.map((dest, i) => (
+            {filteredDestinations.map((dest) => (
               <motion.div
                 layout
                 initial={{ opacity: 0, scale: 0.9 }}

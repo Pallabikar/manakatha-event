@@ -99,7 +99,7 @@ export default function ServicesPage() {
             className="mb-6"
           />
           <p className="text-body md:text-h5 font-serif text-muted/90 leading-relaxed text-balance">
-            A flawless destination wedding is a symphony of a thousand moving parts. We don't just plan events; we architect experiences. From the initial spark of design inspiration to the final departure of your guests, explore how we craft perfection across every phase of your journey.
+            A flawless destination wedding is a symphony of a thousand moving parts. We don&apos;t just plan events; we architect experiences. From the initial spark of design inspiration to the final departure of your guests, explore how we craft perfection across every phase of your journey.
           </p>
         </div>
 

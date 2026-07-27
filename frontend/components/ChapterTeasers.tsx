@@ -77,12 +77,14 @@ const imageEffects = [
     overlay: { initial: { y: 0 }, animate: { y: "-100%" }, transition: { duration: 1.4, ease: [0.77, 0, 0.175, 1], delay: 0.1 } },
     image:   { initial: { y: "20%", scale: 1.05 }, animate: { y: "0%", scale: 1 }, transition: { duration: 1.6, ease: [0.33, 1, 0.68, 1], delay: 0.3 } },
     overlayClass: "bg-primary",
+    useClipOnImage: false,
   },
   // Chapter II — Fade In
   {
     overlay: { initial: { opacity: 1 }, animate: { opacity: 0 }, transition: { duration: 1.8, ease: "easeInOut", delay: 0.1 } },
     image:   { initial: { opacity: 0, scale: 1.03 }, animate: { opacity: 1, scale: 1 }, transition: { duration: 2.0, ease: "easeOut", delay: 0.2 } },
     overlayClass: "bg-primary",
+    useClipOnImage: false,
   },
   // Chapter III — Clip-path reveal (expanding circle)
   {
@@ -96,20 +98,23 @@ const imageEffects = [
     overlay: { initial: { scaleX: 1 }, animate: { scaleX: 0 }, transition: { duration: 1.2, ease: [0.77, 0, 0.175, 1], delay: 0.1 } },
     image:   { initial: { scale: 1.5, opacity: 0 }, animate: { scale: 1, opacity: 1 }, transition: { duration: 1.6, ease: [0.33, 1, 0.68, 1], delay: 0.4 } },
     overlayClass: "bg-primary origin-right",
+    useClipOnImage: false,
   },
   // Chapter V — Zoom Out (image starts small, zooms up to normal)
   {
     overlay: { initial: { scaleY: 1 }, animate: { scaleY: 0 }, transition: { duration: 1.2, ease: [0.77, 0, 0.175, 1], delay: 0.1 } },
     image:   { initial: { scale: 0.6, opacity: 0, borderRadius: "2rem" }, animate: { scale: 1, opacity: 1, borderRadius: "0rem" }, transition: { duration: 1.4, ease: [0.33, 1, 0.68, 1], delay: 0.4 } },
     overlayClass: "bg-primary origin-bottom",
+    useClipOnImage: false,
   },
   // Chapter VI — Diagonal wipe
   {
     overlay: { initial: { clipPath: "polygon(0 0, 100% 0, 100% 100%, 0 100%)" }, animate: { clipPath: "polygon(100% 0, 100% 0, 100% 100%, 100% 100%)" }, transition: { duration: 1.6, ease: [0.77, 0, 0.175, 1], delay: 0.1 } },
     image:   { initial: { x: "-8%", scale: 1.08 }, animate: { x: "0%", scale: 1 }, transition: { duration: 1.8, ease: [0.33, 1, 0.68, 1], delay: 0.3 } },
     overlayClass: "bg-primary",
+    useClipOnImage: false,
   },
-];
+] as const;
 
 function TeaserCard({ chapter, index }: { chapter: typeof chapters[0]; index: number }) {
   const ref = useRef<HTMLDivElement>(null);

@@ -4,7 +4,6 @@ import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X, MapPin, ArrowRight, Star, Clock } from "lucide-react";
 import Image from "next/image";
-import Link from "next/link";
 import InquiryModal from "./InquiryModal";
 
 // Budget Logic Engine

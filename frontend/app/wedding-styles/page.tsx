@@ -159,7 +159,7 @@ export default function WeddingStylesPage() {
               Destination Weddings
             </h2>
             <p className="text-body text-muted/80 leading-relaxed">
-              From intimate beach vows to royal palace weddings, we specialize in creating destination experiences that reflect your unique love story. Whether you dream of saying "I do" under swaying palms or in a centuries-old palace, we bring your vision to life with impeccable attention to every detail.
+              From intimate beach vows to royal palace weddings, we specialize in creating destination experiences that reflect your unique love story. Whether you dream of saying &quot;I do&quot; under swaying palms or in a centuries-old palace, we bring your vision to life with impeccable attention to every detail.
             </p>
           </div>
 
@@ -169,7 +169,7 @@ export default function WeddingStylesPage() {
               <div>
                 <h3 className="font-serif text-h4 text-primary mb-4">Popular Destinations</h3>
                 <p className="text-body text-muted/80 leading-relaxed mb-6">
-                  From heritage palaces to tropical beaches, we've curated celebrations in the world's most enchanting locations.
+                  From heritage palaces to tropical beaches, we&apos;ve curated celebrations in the world&apos;s most enchanting locations.
                 </p>
               </div>
               <div className="flex flex-wrap gap-2">

@@ -3,7 +3,6 @@
 import React, { useRef } from "react";
 import { motion, useInView } from "framer-motion";
 import { PenTool, Users, HeartHandshake, Plane, CheckCircle2 } from "lucide-react";
-import { Container } from "@/components/ui/Container";
 
 const services = [
   {
@@ -33,7 +32,9 @@ const services = [
   }
 ];
 
-function TimelineStep({ service, index }: { service: any, index: number }) {
+type ServiceItem = typeof services[number];
+
+function TimelineStep({ service, index }: { service: ServiceItem, index: number }) {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 

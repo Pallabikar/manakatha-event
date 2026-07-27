@@ -22,7 +22,7 @@ export default function VendorsListPage() {
         <BackButton />
         <div className="max-w-3xl mb-12 mt-6">
           <p className="text-body md:text-h5 font-serif text-muted/90 leading-relaxed">
-            A masterpiece requires masters. Discover our curated network of India's finest decorators, photographers, caterers, and entertainers who bring extraordinary visions to life.
+            A masterpiece requires masters. Discover our curated network of India&apos;s finest decorators, photographers, caterers, and entertainers who bring extraordinary visions to life.
           </p>
         </div>
         

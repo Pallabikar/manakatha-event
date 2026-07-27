@@ -85,7 +85,7 @@ export default function Testimonials() {
               >
                 <Quote size={32} className="text-primary/20 mb-6" />
                 <p className="text-body font-serif text-foreground/90 leading-relaxed mb-8">
-                  "{testimonial.text}"
+                  &quot;{testimonial.text}&quot;
                 </p>
                 <div>
                   <h4 className="text-small font-bold text-foreground tracking-wide uppercase">

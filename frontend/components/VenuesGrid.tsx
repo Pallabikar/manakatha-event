@@ -9,7 +9,7 @@ import { venues } from "@/content/venues";
 import { destinations } from "@/content/destinations";
 
 const capacityRanges = [
-  { label: "All", check: (c: number) => true },
+  { label: "All", check: () => true },
   { label: "< 300 Guests", check: (c: number) => c < 300 },
   { label: "300 - 600 Guests", check: (c: number) => c >= 300 && c <= 600 },
   { label: "> 600 Guests", check: (c: number) => c > 600 },

@@ -72,7 +72,7 @@ export default function InquiryForm({ initialDestination = "" }: { initialDestin
       } else {
         alert("Something went wrong. Please try again.");
       }
-    } catch (err) {
+    } catch {
       alert("Something went wrong. Please try again.");
     } finally {
       setIsSubmitting(false);
@@ -254,7 +254,7 @@ export default function InquiryForm({ initialDestination = "" }: { initialDestin
                     {/* Step 4: Details */}
                     {step === 4 && (
                       <div className="flex flex-col">
-                        <h3 className="font-serif text-h4 mb-6">Let's make it official.</h3>
+                        <h3 className="font-serif text-h4 mb-6">Let&apos;s make it official.</h3>
                         
                         <form id="inquiry-form" onSubmit={handleSubmit} className="flex flex-col gap-5">
                           <div>

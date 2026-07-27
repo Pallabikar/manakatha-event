@@ -70,7 +70,7 @@ export default function VendorDetail({ params }: { params: { slug: string } }) {
             </div>
             
             <h1 className="text-h2 md:text-h1 font-serif mb-4 text-foreground">{vendor.name}</h1>
-            <p className="text-h5 font-serif text-muted/80 mb-8 italic">"{vendor.tagline}"</p>
+            <p className="text-h5 font-serif text-muted/80 mb-8 italic">&quot;{vendor.tagline}&quot;</p>
 
             <p className="text-body text-muted/80 leading-relaxed mb-8">
               {vendor.description}

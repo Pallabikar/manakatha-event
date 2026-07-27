@@ -99,7 +99,7 @@ export default function TestimonialsCarousel() {
             </div>
             
             <p className="text-h5 md:text-h4 font-serif text-foreground leading-relaxed italic mb-8">
-              "{currentTestimonial.quote}"
+              &quot;{currentTestimonial.quote}&quot;
             </p>
             
             <div>

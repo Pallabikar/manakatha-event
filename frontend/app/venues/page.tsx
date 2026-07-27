@@ -34,7 +34,7 @@ export default function VenuesListPage() {
                 Perfect venues create perfect beginnings
               </h1>
               <p className="text-body text-muted/80 leading-relaxed">
-                Finding the right venue is the foundation of an unforgettable event. Our team brings expertise and extensive networks to ensure your celebration unfolds in a space that's nothing short of magical.
+                Finding the right venue is the foundation of an unforgettable event. Our team brings expertise and extensive networks to ensure your celebration unfolds in a space that&apos;s nothing short of magical.
               </p>
             </div>
 

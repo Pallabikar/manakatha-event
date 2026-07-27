@@ -61,7 +61,7 @@ export default function InquiryModal({ isOpen, onClose }: InquiryModalProps) {
             <div className="flex items-center justify-between p-6 border-b border-primary/10 bg-secondary/5">
               <div>
                 <h2 className="text-h4 font-serif text-foreground">Start your story</h2>
-                <p className="text-small text-muted-foreground mt-1">Fill in your details and we'll be in touch.</p>
+                <p className="text-small text-muted-foreground mt-1">Fill in your details and we&apos;ll be in touch.</p>
               </div>
               <button
                 onClick={onClose}

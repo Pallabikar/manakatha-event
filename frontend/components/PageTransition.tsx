@@ -1,28 +1,21 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import { usePathname } from "next/navigation";
-import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
+import { AnimatePresence, motion, useReducedMotion, Variants } from "framer-motion";
 import { getTransitionForRoute } from "@/lib/transitions";
 import { AppProgressBar as ProgressBar } from "next-nprogress-bar";
 
 export default function PageTransition({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const shouldReduceMotion = useReducedMotion();
-  
-  // Track previous path to know direction
-  const [prevPath, setPrevPath] = useState(pathname);
-  
-  useEffect(() => {
-    setPrevPath(pathname);
-  }, [pathname]);
 
   const transitionType = shouldReduceMotion ? 'fallback' : getTransitionForRoute(pathname);
 
   // Define the master variants for the container.
   // We use standard fade for the main content to avoid layout thrashing,
   // and we render specific visual overlays (curtains, wipes) inside the components below.
-  const containerVariants = {
+  const containerVariants: Variants = {
     initial: { opacity: 0 },
     enter: { 
       opacity: 1, 

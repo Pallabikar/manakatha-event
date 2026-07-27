@@ -9,7 +9,7 @@ export async function POST(req: Request) {
     await new Promise(resolve => setTimeout(resolve, 1500));
 
     return NextResponse.json({ success: true, message: "Inquiry received successfully." }, { status: 200 });
-  } catch (error) {
+  } catch {
     return NextResponse.json({ success: false, message: "Failed to process inquiry." }, { status: 400 });
   }
 }

@@ -5,7 +5,7 @@ import BackButton from "@/components/BackButton";
 import DestinationsGrid from "@/components/DestinationsGrid";
 import DestinationsHero from "@/components/DestinationsHero";
 import InquiryForm from "@/components/InquiryForm";
-import { Check, ShieldCheck, HelpCircle } from "lucide-react";
+import { ShieldCheck } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Destination Weddings | Manakatha Events",
@@ -87,7 +87,9 @@ export default function DestinationsListPage() {
   return (
     <main className="min-h-screen bg-background">
       {/* Dynamic slideshow hero with booking search overlay */}
-      <DestinationsHero />
+      <Suspense fallback={<div className="min-h-[90svh] w-full bg-primary flex items-center justify-center font-serif text-white">Loading hero...</div>}>
+        <DestinationsHero />
+      </Suspense>
 
       <Container className="py-12">
         <BackButton />

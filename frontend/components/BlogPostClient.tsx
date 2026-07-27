@@ -9,7 +9,6 @@ import {
   Calendar,
   ArrowLeft,
   ArrowRight,
-  ChevronUp,
   Share2,
   Tag,
 } from "lucide-react";

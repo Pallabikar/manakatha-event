@@ -7,7 +7,6 @@ import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { siteConfig } from "@/lib/config";
-import { Button } from "@/components/ui/Button";
 
 export default function Nav() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -72,11 +71,12 @@ export default function Nav() {
                 );
               })}
             </div>
-            <Button size="sm" asChild>
-              <Link href="/#inquiry">
-                Start Your Story
-              </Link>
-            </Button>
+            <Link 
+              href="/#inquiry"
+              className="inline-flex items-center justify-center rounded-button font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 bg-primary text-white hover:bg-primary-hover px-4 py-2 text-small"
+            >
+              Start Your Story
+            </Link>
           </div>
 
           {/* Mobile Menu Toggle */}
@@ -131,16 +131,13 @@ export default function Nav() {
                 transition={{ delay: 0.1 + siteConfig.navLinks.length * 0.1, duration: 0.4 }}
                 className="mt-4 w-full"
               >
-                <Button 
-                  className="w-full" 
-                  size="lg" 
-                  asChild
+                <Link
+                  href="/#inquiry"
+                  className="w-full inline-flex items-center justify-center rounded-button font-medium transition-colors focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 bg-primary text-white hover:bg-primary-hover px-8 py-4 text-h6 text-center"
                   onClick={() => setMobileMenuOpen(false)}
                 >
-                  <Link href="/#inquiry">
-                    Start Your Story
-                  </Link>
-                </Button>
+                  Start Your Story
+                </Link>
               </motion.div>
             </div>
           </motion.div>
